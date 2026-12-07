@@ -38,9 +38,6 @@ Hi! I'm Felipe Lourenço Bredun, a Front-End Developer passionate about building
 
 ### 📊 Statistics
 
-| General statistics | Most Used Technologies |
+| General Statistics | Most Used Technologies |
 | :---: | :---: |
-| ![][stats] | ![][langs] |
-
-[stats]: https://github-readme-stats.vercel.app/api?username=felipe-bredun&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br
-[langs]: https://github-readme-stats.vercel.app/api/top-langs/?username=felipe-bredun&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9
+| <img src="https://github-readme-stats.vercel.app/api?username=felipe-bredun&show_icons=true&theme=tokyonight&include_all_commits=true&locale=en" alt="GitHub Stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipe-bredun&theme=tokyonight&layout=compact&custom_title=Technologies&langs_count=9" alt="Top Langs" /> |
