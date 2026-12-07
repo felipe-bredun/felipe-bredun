@@ -36,22 +36,17 @@ Hi! I'm Felipe Lourenço Bredun, a Front-End Developer passionate about building
 <br/>
 <br/>
 
-### 📊 Estatísticas
+### 📊 Statistics
 
-<p>
+<p align="center">
   <img 
-    align="left" 
     alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
+    height="192" 
     src="https://github-readme-stats.vercel.app/api?username=felipe-bredun&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
   />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipe-bredun&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+  <img 
+    alt="Top Langs" 
+    height="192" 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipe-bredun&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
   />
-
 </p>
