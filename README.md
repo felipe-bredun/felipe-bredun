@@ -32,12 +32,3 @@ Hi! I'm Felipe Lourenço Bredun, a Front-End Developer passionate about building
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
 />
-
-<br/>
-<br/>
-
-### 📊 Statistics
-
-| General Statistics | Most Used Technologies |
-| :---: | :---: |
-| <img src="https://github-readme-stats.vercel.app/api?username=felipe-bredun&show_icons=true&theme=tokyonight&include_all_commits=true&locale=en" alt="GitHub Stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipe-bredun&theme=tokyonight&layout=compact&custom_title=Technologies&langs_count=9" alt="Top Langs" /> |
