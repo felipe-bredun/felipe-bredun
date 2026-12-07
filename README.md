@@ -1,12 +1,14 @@
 ## Felipe Lourenço Bredun
 
-**Front-End Developer`**
+---
+
+**Front-End Developer**
 
 Hi! I'm Felipe Lourenço Bredun, a Front-End Developer passionate about building modern, responsive, and user-friendly web experiences.
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🤖 Languages ​​and technology
 
 <img 
     align="left" 
