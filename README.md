@@ -1,4 +1,6 @@
-## Que bom te ver por aqui 😁
+## Felipe Lourenço Bredun
+
+**`Desenvolvedor Front-End`**
 
  <div>
    <a href="https://github.com/felipe-bredun">
